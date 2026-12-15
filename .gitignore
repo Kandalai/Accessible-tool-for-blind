@@ -1,0 +1,31 @@
+# Python
+ai-service/venv/
+ai-service/.venv/
+ai-service/__pycache__/
+*.pyc
+
+# Java
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/uploads/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+**/.env
+
+# Local logs
+*.log
